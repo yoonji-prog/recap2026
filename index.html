@@ -3,7 +3,8 @@
 <meta name="robots" content="noindex,nofollow">
 <style>
 :root{--bg:#0d1020;--ink:#f3f1ea;--sub:#a3a6b8;--line:rgba(255,255,255,.1);--a:#ffcf3f;--b:#6c8cff;--c:#ff6b8b;--card:#161a30}
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;line-height:1.6;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
 section{padding:120px 0;border-top:1px solid var(--line)}
@@ -98,6 +99,17 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.2;letter-spacing:-.02em;margin-b
 .shift ul{list-style:none;display:grid;gap:8px} .shift li{display:flex;justify-content:space-between;padding:10px 14px;border-radius:10px}
 .shift li span{color:var(--sub);font-size:14px;white-space:nowrap} .up{background:rgba(255,207,63,.12)} .dn{background:rgba(108,140,255,.12)}
 @media (max-width:860px){.hero2{grid-template-columns:1fr}.hero2>span{transform:rotate(90deg);text-align:center}.cr{grid-template-columns:1fr auto auto auto}.cn{grid-column:1/-1;text-align:left}.shift{grid-template-columns:1fr}}
+/* ai */
+.sh small{font-weight:400;font-size:13px}
+.aib{background:rgba(108,140,255,.12);border-radius:20px;padding:24px 28px;margin-bottom:16px}
+.aib b{font-size:clamp(24px,3vw,34px);font-weight:900;color:var(--b);letter-spacing:-.02em} .aib p{color:#cfd2e2;margin-top:6px}
+.sgs.three{grid-template-columns:repeat(3,1fr)}
+.vs{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:16px;align-items:center;margin-top:16px;background:var(--card);border-radius:20px;padding:24px}
+.vs small{color:var(--sub);font-weight:700} .vs ul{list-style:none;margin-top:8px;display:grid;gap:4px}
+.vs li{color:var(--sub);font-size:14px} .vs li b{display:inline-block;min-width:3.4em;color:var(--ink);font-size:20px;font-weight:900}
+.vs>div:last-child li b{color:var(--b)} .vsm{text-align:center;font-size:17px;font-weight:700;line-height:1.5;padding:0 8px}
+.grs{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.sgs.three,.grs{grid-template-columns:1fr}.vs{grid-template-columns:1fr 1fr}.vsm{grid-column:1/-1;order:-1}}
 /* end */
 .end{text-align:center;padding:160px 0;background:radial-gradient(50% 60% at 50% 40%,rgba(255,207,63,.18),transparent 70%)}
 .end h2{font-size:clamp(36px,5vw,64px)} .end .lead{margin:16px auto 0}
@@ -107,6 +119,25 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.2;letter-spacing:-.02em;margin-b
 .reveal.on{opacity:1;transform:none}
 .nw{white-space:nowrap}
 @media (max-width:860px){.stats,.qs{grid-template-columns:repeat(2,1fr)}.months{grid-template-columns:1fr 1fr}.bento>*{grid-column:span 6!important}}
+@media (max-width:600px){
+ .wrap{padding:0 20px} section{padding:72px 0} .end{padding:96px 0}
+ h2{font-size:28px} .lead{font-size:15px} .eyebrow{font-size:11px;margin-bottom:12px}
+ .cover .big{font-size:23vw} .cover p{font-size:17px}
+ .stats{grid-template-columns:1fr 1fr;gap:10px;margin-top:28px} .st{padding:20px 16px;border-radius:16px} .st b{font-size:30px} .st>span{font-size:12.5px}
+ .chart{gap:4px;height:200px;margin-top:40px} .bar b{display:none} .bar.hot b{display:block;font-size:12px;top:-20px} .bar span{font-size:11px} .bar i{border-radius:6px 6px 2px 2px}
+ .bento{grid-template-columns:1fr;gap:12px;margin-top:28px} .bento>*{grid-column:auto!important;grid-row:auto!important} .bx{padding:22px 18px;border-radius:18px}
+ .kw li{padding:8px 12px;font-size:14px} .huge{font-size:44px} .habits{gap:8px} .habits b{font-size:22px} .habits div{padding:12px}
+ .hrs{height:90px}
+ .qs{grid-template-columns:1fr 1fr;gap:20px 14px;margin-top:28px} .q h3{font-size:17px} .q p{font-size:13.5px}
+ .months{grid-template-columns:1fr;gap:12px;margin-top:28px} .mo{padding:20px} .mo h3{font-size:17px}
+ .hero2{grid-template-columns:1fr;gap:10px;margin-top:28px} .hero2>div{padding:22px} .hero2>span{text-align:center;transform:rotate(90deg);font-size:26px}
+ .cr{grid-template-columns:auto 1fr auto;gap:4px 10px;padding:14px 16px} .cl{grid-column:1/-1;font-size:14px}
+ .cv{font-size:20px;text-align:left} .cv.old{font-size:15px} .ar{text-align:center} .cn{grid-column:1/-1;text-align:left;font-size:13px}
+ .shift{grid-template-columns:1fr;gap:12px} .shift>div{padding:20px}
+ .badge{padding:26px 22px;border-radius:20px;margin-top:28px} .badge b{font-size:32px} .badge p{font-size:16px}
+ .sgs,.grs{grid-template-columns:1fr;gap:12px} .sg,.gr{padding:20px} .sh{margin:40px 0 12px}
+ .end h2{font-size:32px} .foot{padding:24px 20px 40px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 @media print{.reveal{opacity:1;transform:none}.bar i,.hb i{height:var(--h)!important}.kw li i{width:var(--w)!important}.scroll{display:none}}
 </style></head><body>
@@ -187,10 +218,16 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.2;letter-spacing:-.02em;margin-b
 <section class="me"><div class="wrap">
 <div class="eyebrow reveal">WHO I WAS</div>
 <h2 class="reveal">대화로 본 나</h2>
-<div class="badge reveal" style="--d:100ms"><small>2026년의 나는</small><b>확인왕 조율형 기획자</b><p>꼼꼼히 되묻고 정리해 여러 팀을 끝까지 연결하는 실무형 기획자</p><div class="chips"><span>#꼼꼼함</span><span>#조율</span><span>#구조화</span><span>#데이터</span><span>#책임감</span></div></div>
+<div class="badge reveal" style="--d:100ms"><small>2026년의 나는</small><b>확인왕 조율형 기획자</b><p>되묻고 다듬기를 반복해 여러 팀과 시안을 끝까지 맞추는 실무형 기획자</p><div class="chips"><span>#검증</span><span>#디벨롭</span><span>#근거</span><span>#시안</span><span>#조율</span></div></div>
 <h4 class="sh reveal">잘하는 것</h4><div class="sgs"><div class="sg reveal" style="--d:0ms"><span class="sn">01</span><h3>되묻는 확인 습관</h3><p>이해한 내용을 항목별로 다시 정리해 되묻고, 결정하기 전에 전제와 범위를 꼼꼼히 맞춰 오해를 줄인다</p><small>물음표가 들어간 메시지 2,883개 (27%), &#x27;확인&#x27; 1,638개</small></div><div class="sg reveal" style="--d:80ms"><span class="sn">02</span><h3>구조화된 공유</h3><p>회의 결과·일정·이슈를 개요, 원인, 담당, 다음 단계로 나눠 정리하고 관련자를 빠짐없이 참조로 건다</p><small>항목으로 정리한 메시지 655개, 참조(cc, 멘션) 477개</small></div><div class="sg reveal" style="--d:160ms"><span class="sn">03</span><h3>데이터로 말하기</h3><p>플랫폼별 수치를 비교하고 지표에 인사이트까지 붙여, 이슈와 성과를 근거 중심으로 전달한다</p><small>데이터, 지표, 수치를 다룬 메시지 609개</small></div><div class="sg reveal" style="--d:240ms"><span class="sn">04</span><h3>프로세스 개선</h3><p>요청 절차, 업무 흐름, 운영 요소 분리를 직접 제안하고 만들어 반복되는 비효율을 줄인다</p><small>Modoo 운영 가이드(10월), 뱃지 운영 가이드(11월)를 직접 만들어 공유</small></div></div>
-<h4 class="sh reveal">2027년에 더 좋아질 것</h4><div class="grs"><div class="gr reveal" style="--d:0ms"><h3>결론 먼저 말하기</h3><p>질문을 여러 메시지로 나눠 보내기보다 요청과 결론을 첫 줄에 두면 상대가 더 빨리 답할 수 있어요</p><small>1분 안에 같은 대화로 이어 보낸 메시지 42%</small></div><div class="gr reveal" style="--d:100ms"><h3>확신 있는 표현</h3><p>&#x27;~것 같아요&#x27; 같은 완곡한 끝맺음을 조금 줄이고 판단을 분명히 말하면 리더십이 더 잘 전해질 거예요</p><small>&#x27;~것 같아요&#x27; 류의 끝맺음 1,256개 (11%)</small></div></div>
-<p class="note reveal">내가 쓴 메시지 표본 1,050개를 읽고 정리한 평가예요. 숫자는 1년 전체 10,570개 기준.</p>
+<h4 class="sh reveal">AI와 일할 때의 나 <small>(Claude 에게 보낸 요청 1,623개, 33개 대화, 10월 14일부터)</small></h4>
+<div class="aib reveal"><b>반문하는 디렉터</b><p>방향은 직접 정하고 근거를 되물으며 시안을 여러 차례 다듬어 완성한다</p></div>
+<div class="sgs three"><div class="sg reveal" style="--d:0ms"><span class="sn">AI 1</span><h3>근거 되묻기</h3><p>추천안을 그대로 받지 않고 이유와 최선인지를 물어 판단 근거를 먼저 확인한다</p><small>물음표가 들어간 요청 51%, &#x27;추천&#x27; 89번</small></div><div class="sg reveal" style="--d:80ms"><span class="sn">AI 2</span><h3>끝까지 점검</h3><p>반영 여부, 간격, 정렬, 앞뒤 내용이 맞는지 거듭 확인해 빠진 부분을 짚어낸다</p><small>검토, 점검, 확인 요청 396번</small></div><div class="sg reveal" style="--d:160ms"><span class="sn">AI 3</span><h3>맥락 바로잡기</h3><p>팀 용어, 회의 결론, 기존 정책을 알려 주며 AI가 잘못 이해한 부분을 그때그때 고친다</p><small>&#x27;근데, 기존에&#x27; 로 시작해 바로잡은 요청 44번</small></div></div>
+<div class="vs reveal"><div><small>사람에게 (슬랙)</small><ul><li><b>11%</b>'감사'</li><li><b>11%</b>'ㅋㅋ'</li><li><b>11%</b>'~것 같아요'</li></ul></div>
+<div class="vsm">사람에게는 조심스럽고 완곡하지만 AI에게는 짧고 단호하게 채택과 제외를 정한다</div>
+<div><small>AI에게 (Claude)</small><ul><li><b>0.4%</b>'감사'</li><li><b>0.1%</b>'ㅋㅋ'</li><li><b>15%</b>'응, 진행해줘'</li></ul></div></div>
+<h4 class="sh reveal">2027년에 더 좋아질 것</h4><div class="grs"><div class="gr reveal" style="--d:0ms"><h3>결론 먼저 말하기</h3><p>질문을 여러 메시지로 나눠 보내기보다 요청과 결론을 첫 줄에 두면 상대가 더 빨리 답할 수 있어요</p><small>1분 안에 같은 대화로 이어 보낸 메시지 42%</small></div><div class="gr reveal" style="--d:100ms"><h3>확신 있는 표현</h3><p>&#x27;~것 같아요&#x27; 같은 완곡한 끝맺음을 조금 줄이고 판단을 분명히 말하면 리더십이 더 잘 전해질 거예요</p><small>&#x27;~것 같아요&#x27; 류의 끝맺음 1,256개 (11%)</small></div><div class="gr reveal" style="--d:200ms"><h3>기준 먼저 건네기</h3><p>완료 기준과 유지할 조건을 처음에 같이 주면 점검 왕복이 줄어 디벨롭에 더 집중할 수 있어요</p><small>&#x27;진행해줘, 응&#x27; 253번, 점검 요청 396번의 왕복</small></div></div>
+<p class="note reveal">슬랙 메시지 표본 1,050개와 Claude 에게 보낸 요청 표본 500개를 읽고 정리한 평가예요. 숫자는 슬랙 10,570개, Claude 요청 1,623개 전체 기준.</p>
 </div></section>
 <section class="end"><div class="wrap">
 <h2 class="reveal">10,570개의 말,<br>네 번의 오픈.</h2>
